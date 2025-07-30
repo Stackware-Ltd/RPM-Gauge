@@ -8,7 +8,7 @@
 Before setting up, make sure you have the following hardware and tools:
 
 ### ✅ Hardware
-- Raspberry Pi (Recommended: **Raspberry Pi Zero 2 W** or **Raspberry Pi 4**)
+- Raspberry Pi (**Raspberry Pi Zero 2 W**)
 - **microSD Card** (Minimum 16GB, Class 10 or UHS-I recommended)
 - **microSD Card Reader** (built-in or external USB reader for your laptop)
 - Power Supply for your Pi (official supply or equivalent)

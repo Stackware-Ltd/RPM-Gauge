@@ -1,0 +1,1 @@
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/appGuage_autogen/include/../EWIEGA46WW/moc_SerialHandler.cpp.json

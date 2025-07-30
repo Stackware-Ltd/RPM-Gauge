@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-eeac1fd81a212902d534.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Guage",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-4e08ca533a4d4b416df3.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-a3e2cd4cfbd001f9f6c4.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-a0c695b7358be1e67104.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-c7ea759195ed40cdf9dc.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-141e88a40f09cfe87d71.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage-Debug-7216c0dcde48dfdc4ea2.json",
+					"name" : "appGuage",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_autogen-Debug-926a00ad0adf742a7b54.json",
+					"name" : "appGuage_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_autogen_timestamp_deps-Debug-8870fb2677fc83139984.json",
+					"name" : "appGuage_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_copy_qml-Debug-7481ae7c6a72449f2042.json",
+					"name" : "appGuage_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_copy_res-Debug-4fd475bb96c1609b224b.json",
+					"name" : "appGuage_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_qmlimportscan-Debug-3c742775441ffb030384.json",
+					"name" : "appGuage_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_qmllint-Debug-3d0cdedbc3ca973f09a9.json",
+					"name" : "appGuage_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_qmllint_json-Debug-8d2bf1b1e2eab6223f42.json",
+					"name" : "appGuage_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_qmllint_module-Debug-e29dcf9c81e04824cf4f.json",
+					"name" : "appGuage_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appGuage_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appGuage_qmltyperegistration-Debug-f55888d0a73556f37ad9.json",
+					"name" : "appGuage_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appGuage_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appGuage_aotstats_target-Debug-54d941fa00d9ade42b1b.json",
+					"name" : "module_appGuage_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug",
+		"source" : "/home/rabeea/Guage"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

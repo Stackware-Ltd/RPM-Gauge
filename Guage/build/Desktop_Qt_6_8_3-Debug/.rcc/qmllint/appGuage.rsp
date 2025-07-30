@@ -1,0 +1,11 @@
+--bare
+-I
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug
+-I
+/home/rabeea/Qt/6.8.3/gcc_64/qml
+--resource
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qmake_Guage.qrc
+--resource
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/appGuage_raw_qml_0.qrc
+/home/rabeea/Guage/Main.qml
+/home/rabeea/Guage/GaugeCanvas.qml

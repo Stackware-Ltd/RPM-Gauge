@@ -1,0 +1,1140 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "appGuage"
+		}
+	],
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"_qt_internal_create_executable",
+			"qt6_add_executable",
+			"qt_add_executable",
+			"install",
+			"target_link_libraries",
+			"set_target_properties",
+			"include",
+			"find_package",
+			"find_dependency",
+			"_qt_internal_find_qt_dependencies",
+			"qt6_add_qml_module",
+			"qt_add_qml_module",
+			"set_property",
+			"_qt_internal_find_third_party_dependencies",
+			"add_dependencies",
+			"_qt_internal_qml_copy_files_to_build_dir",
+			"qt6_target_qml_sources",
+			"_qt_internal_scan_qml_imports",
+			"_qt_internal_generate_deploy_qml_imports_script",
+			"cmake_language",
+			"_qt_internal_finalize_executable",
+			"qt6_finalize_target",
+			"target_include_directories",
+			"_qt_internal_qml_type_registration",
+			"target_sources",
+			"qt6_extract_metatypes",
+			"__qt_propagate_generated_resource",
+			"_qt_internal_process_resource",
+			"qt6_add_resources",
+			"_qt_internal_target_enable_qmlcachegen",
+			"_qt_internal_expose_deferred_files_to_ide"
+		],
+		"files" : 
+		[
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+			"CMakeLists.txt",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Quick/Qt6QuickTargets.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake",
+			"build/Desktop_Qt_6_8_3-Debug/.qtc/package-manager/maintenance_tool_provider.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6QmlMeta/Qt6QmlMetaTargets.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6QmlMeta/Qt6QmlMetaConfig.cmake",
+			"/home/rabeea/Qt/Tools/CMake/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
+			"/home/rabeea/Qt/Tools/CMake/share/cmake-3.30/Modules/FindOpenGL.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6/FindWrapOpenGL.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
+			"/home/rabeea/Qt/6.8.3/gcc_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:792:EVAL"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 11,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 945,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 646,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 695,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 43,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 38,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 51,
+				"parent" : 0
+			},
+			{
+				"command" : 8,
+				"file" : 1,
+				"line" : 7,
+				"parent" : 0
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 297,
+				"parent" : 8
+			},
+			{
+				"file" : 3,
+				"parent" : 9
+			},
+			{
+				"command" : 7,
+				"file" : 3,
+				"line" : 55,
+				"parent" : 10
+			},
+			{
+				"file" : 2,
+				"parent" : 11
+			},
+			{
+				"command" : 6,
+				"file" : 2,
+				"line" : 61,
+				"parent" : 12
+			},
+			{
+				"command" : 7,
+				"file" : 3,
+				"line" : 43,
+				"parent" : 10
+			},
+			{
+				"file" : 9,
+				"parent" : 14
+			},
+			{
+				"command" : 10,
+				"file" : 9,
+				"line" : 45,
+				"parent" : 15
+			},
+			{
+				"command" : 9,
+				"file" : 8,
+				"line" : 145,
+				"parent" : 16
+			},
+			{
+				"command" : 8,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 17
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 315,
+				"parent" : 18
+			},
+			{
+				"file" : 6,
+				"parent" : 19
+			},
+			{
+				"command" : 7,
+				"file" : 6,
+				"line" : 55,
+				"parent" : 20
+			},
+			{
+				"file" : 5,
+				"parent" : 21
+			},
+			{
+				"command" : 6,
+				"file" : 5,
+				"line" : 61,
+				"parent" : 22
+			},
+			{
+				"command" : 12,
+				"file" : 1,
+				"line" : 15,
+				"parent" : 0
+			},
+			{
+				"command" : 11,
+				"file" : 10,
+				"line" : 1254,
+				"parent" : 24
+			},
+			{
+				"command" : 5,
+				"file" : 10,
+				"line" : 596,
+				"parent" : 25
+			},
+			{
+				"command" : 9,
+				"file" : 8,
+				"line" : 145,
+				"parent" : 16
+			},
+			{
+				"command" : 8,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 27
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 315,
+				"parent" : 28
+			},
+			{
+				"file" : 12,
+				"parent" : 29
+			},
+			{
+				"command" : 7,
+				"file" : 12,
+				"line" : 58,
+				"parent" : 30
+			},
+			{
+				"file" : 11,
+				"parent" : 31
+			},
+			{
+				"command" : 6,
+				"file" : 11,
+				"line" : 61,
+				"parent" : 32
+			},
+			{
+				"command" : 9,
+				"file" : 8,
+				"line" : 145,
+				"parent" : 16
+			},
+			{
+				"command" : 8,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 34
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 315,
+				"parent" : 35
+			},
+			{
+				"file" : 16,
+				"parent" : 36
+			},
+			{
+				"command" : 7,
+				"file" : 16,
+				"line" : 43,
+				"parent" : 37
+			},
+			{
+				"file" : 15,
+				"parent" : 38
+			},
+			{
+				"command" : 14,
+				"file" : 15,
+				"line" : 37,
+				"parent" : 39
+			},
+			{
+				"command" : 9,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 40
+			},
+			{
+				"command" : 8,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 41
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 322,
+				"parent" : 42
+			},
+			{
+				"file" : 14,
+				"parent" : 43
+			},
+			{
+				"command" : 8,
+				"file" : 14,
+				"line" : 13,
+				"parent" : 44
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 322,
+				"parent" : 45
+			},
+			{
+				"file" : 13,
+				"parent" : 46
+			},
+			{
+				"command" : 13,
+				"file" : 13,
+				"line" : 712,
+				"parent" : 47
+			},
+			{
+				"command" : 6,
+				"file" : 13,
+				"line" : 710,
+				"parent" : 47
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 647,
+				"parent" : 2
+			},
+			{
+				"command" : 17,
+				"file" : 10,
+				"line" : 916,
+				"parent" : 25
+			},
+			{
+				"command" : 16,
+				"file" : 10,
+				"line" : 3482,
+				"parent" : 51
+			},
+			{
+				"command" : 15,
+				"file" : 10,
+				"line" : 2887,
+				"parent" : 52
+			},
+			{
+				"command" : 16,
+				"file" : 10,
+				"line" : 3488,
+				"parent" : 51
+			},
+			{
+				"command" : 15,
+				"file" : 10,
+				"line" : 2887,
+				"parent" : 54
+			},
+			{
+				"file" : 1,
+				"line" : -1,
+				"parent" : 0
+			},
+			{
+				"command" : 22,
+				"file" : 17,
+				"line" : 1,
+				"parent" : 56
+			},
+			{
+				"command" : 21,
+				"file" : 0,
+				"line" : 823,
+				"parent" : 57
+			},
+			{
+				"command" : 20,
+				"file" : 0,
+				"line" : 745,
+				"parent" : 58
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 745,
+				"parent" : 59
+			},
+			{
+				"command" : 18,
+				"file" : 10,
+				"line" : 4361,
+				"parent" : 60
+			},
+			{
+				"command" : 15,
+				"file" : 10,
+				"line" : 4136,
+				"parent" : 61
+			},
+			{
+				"command" : 24,
+				"file" : 10,
+				"line" : 796,
+				"parent" : 25
+			},
+			{
+				"command" : 23,
+				"file" : 10,
+				"line" : 3864,
+				"parent" : 63
+			},
+			{
+				"command" : 23,
+				"file" : 10,
+				"line" : 3889,
+				"parent" : 63
+			},
+			{
+				"command" : 26,
+				"file" : 10,
+				"line" : 3689,
+				"parent" : 63
+			},
+			{
+				"command" : 25,
+				"file" : 0,
+				"line" : 1500,
+				"parent" : 66
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 3855,
+				"parent" : 63
+			},
+			{
+				"command" : 29,
+				"file" : 10,
+				"line" : 850,
+				"parent" : 25
+			},
+			{
+				"command" : 28,
+				"file" : 0,
+				"line" : 406,
+				"parent" : 69
+			},
+			{
+				"command" : 27,
+				"file" : 0,
+				"line" : 2547,
+				"parent" : 70
+			},
+			{
+				"command" : 25,
+				"file" : 0,
+				"line" : 2089,
+				"parent" : 71
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 897,
+				"parent" : 25
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 3209,
+				"parent" : 51
+			},
+			{
+				"command" : 30,
+				"file" : 10,
+				"line" : 3346,
+				"parent" : 51
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 1723,
+				"parent" : 75
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 3402,
+				"parent" : 51
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 3209,
+				"parent" : 51
+			},
+			{
+				"command" : 25,
+				"file" : 10,
+				"line" : 3402,
+				"parent" : 51
+			},
+			{
+				"command" : 29,
+				"file" : 10,
+				"line" : 3504,
+				"parent" : 51
+			},
+			{
+				"command" : 28,
+				"file" : 0,
+				"line" : 406,
+				"parent" : 80
+			},
+			{
+				"command" : 27,
+				"file" : 0,
+				"line" : 2547,
+				"parent" : 81
+			},
+			{
+				"command" : 25,
+				"file" : 0,
+				"line" : 2089,
+				"parent" : 82
+			},
+			{
+				"command" : 31,
+				"file" : 0,
+				"line" : 817,
+				"parent" : 57
+			},
+			{
+				"command" : 25,
+				"file" : 0,
+				"line" : 2212,
+				"parent" : 84
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-DQT_QML_DEBUG -g -fdiagnostics-color=always"
+				},
+				{
+					"backtrace" : 50,
+					"fragment" : "-fPIC"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 50,
+					"define" : "QT_CORE_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_GUI_LIB"
+				},
+				{
+					"backtrace" : 26,
+					"define" : "QT_NETWORK_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_OPENGL_LIB"
+				},
+				{
+					"backtrace" : 26,
+					"define" : "QT_QMLINTEGRATION_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QMLMETA_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QMLMODELS_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QMLWORKERSCRIPT_LIB"
+				},
+				{
+					"backtrace" : 26,
+					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QUICK_LIB"
+				},
+				{
+					"backtrace" : 7,
+					"define" : "QT_SERIALPORT_LIB"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/appGuage_autogen/include"
+				},
+				{
+					"backtrace" : 64,
+					"path" : "/home/rabeea/Guage"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQml/6.8.3"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQml/6.8.3/QtQml"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtCore/6.8.3"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtCore/6.8.3/QtCore"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtCore"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/mkspecs/linux-g++"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQml"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQmlIntegration"
+				},
+				{
+					"backtrace" : 65,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtNetwork"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQuick"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtGui"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQmlMeta"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQmlModels"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtQmlWorkerScript"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtOpenGL"
+				},
+				{
+					"backtrace" : 7,
+					"isSystem" : true,
+					"path" : "/home/rabeea/Qt/6.8.3/gcc_64/include/QtSerialPort"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				3,
+				4,
+				7,
+				8,
+				10,
+				11
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 53,
+			"id" : "appGuage_copy_qml::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 55,
+			"id" : "appGuage_copy_res::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 62,
+			"id" : "appGuage_qmlimportscan::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "appGuage_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "appGuage_autogen::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "appGuage::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 5,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/tmp"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-DQT_QML_DEBUG -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/rabeea/Qt/6.8.3/gcc_64/lib:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6Quick.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6SerialPort.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 13,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6QmlMeta.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 23,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6QmlWorkerScript.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 13,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6QmlModels.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 26,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6Qml.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 33,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6Network.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 13,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6OpenGL.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 13,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6Gui.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 48,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libGLX.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 49,
+				"fragment" : "/usr/lib/x86_64-linux-gnu/libOpenGL.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 50,
+				"fragment" : "/home/rabeea/Qt/6.8.3/gcc_64/lib/libQt6Core.so.6.8.3",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-Wl,-rpath-link,/home/rabeea/Qt/6.8.3/gcc_64/lib",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "appGuage",
+	"nameOnDisk" : "appGuage",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				15,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1,
+				3,
+				4,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				2,
+				13
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				5
+			]
+		},
+		{
+			"name" : "Resources",
+			"sourceIndexes" : 
+			[
+				12,
+				14
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/appGuage_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 67,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/meta_types/qt6appguage_debug_metatypes.json.gen",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 68,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/appguage_qmltyperegistrations.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 72,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qrc_qmake_Guage.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 73,
+			"path" : "SerialHandler.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 74,
+			"path" : "Main.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 76,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.rcc/qmlcache/appGuage_qmlcache_loader.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 77,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.rcc/qmlcache/appGuage_Main_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 78,
+			"path" : "GaugeCanvas.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 79,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.rcc/qmlcache/appGuage_GaugeCanvas_qml.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 83,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qrc_appGuage_raw_qml_0.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 85,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qmake_Guage.qrc",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 85,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/Guage/qmldir",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 85,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.qt/rcc/appGuage_raw_qml_0.qrc",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/appGuage_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/meta_types/qt6appguage_debug_metatypes.json.gen.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/appguage_qmltyperegistrations.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qrc_qmake_Guage.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.rcc/qmlcache/appGuage_qmlcache_loader.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.rcc/qmlcache/appGuage_Main_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.rcc/qmlcache/appGuage_GaugeCanvas_qml.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qrc_appGuage_raw_qml_0.cpp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/appGuage_autogen/timestamp.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_8_3-Debug/meta_types/appGuage_json_file_list.txt.rule",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 50,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6core_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6qml_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 26,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6network_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6quick_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6gui_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6qmlmeta_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6qmlmodels_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6qmlworkerscript_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6opengl_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 7,
+			"path" : "/home/rabeea/Qt/6.8.3/gcc_64/metatypes/qt6serialport_relwithdebinfo_metatypes.json",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/Guage/">
+    <file alias="Main.qml">/home/rabeea/Guage/Main.qml</file>
+    <file alias="GaugeCanvas.qml">/home/rabeea/Guage/GaugeCanvas.qml</file>
+  </qresource>
+</RCC>
+

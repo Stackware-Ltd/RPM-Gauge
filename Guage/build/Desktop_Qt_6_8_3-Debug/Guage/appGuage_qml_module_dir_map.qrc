@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/Guage">/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/Guage</file>
+
+  </qresource>
+</RCC>

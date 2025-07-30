@@ -1,0 +1,6 @@
+module Guage
+typeinfo appGuage.qmltypes
+prefer :/qt/qml/Guage/
+Main 1.0 Main.qml
+GaugeCanvas 1.0 GaugeCanvas.qml
+

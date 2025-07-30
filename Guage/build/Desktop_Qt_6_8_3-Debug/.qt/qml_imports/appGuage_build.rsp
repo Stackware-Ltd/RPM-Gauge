@@ -1,0 +1,14 @@
+-rootPath
+/home/rabeea/Guage
+-cmake-output
+-output-file
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/qml_imports/appGuage_build.cmake
+-importPath
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/Guage
+-importPath
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug
+-importPath
+/home/rabeea/Qt/6.8.3/gcc_64/qml
+-qrcFiles
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qmake_Guage.qrc
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/appGuage_raw_qml_0.qrc

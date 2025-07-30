@@ -1,0 +1,6 @@
+--resource
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qmake_Guage.qrc
+--resource
+/home/rabeea/Guage/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/appGuage_raw_qml_0.qrc
+/qt/qml/Guage/Main.qml
+/qt/qml/Guage/GaugeCanvas.qml

@@ -1,0 +1,34 @@
+[
+    {
+        "classes": [
+            {
+                "className": "SerialHandler",
+                "lineNumber": 8,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "data",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "sendData",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "SerialHandler",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "SerialHandler.h",
+        "outputRevision": 68
+    }
+]

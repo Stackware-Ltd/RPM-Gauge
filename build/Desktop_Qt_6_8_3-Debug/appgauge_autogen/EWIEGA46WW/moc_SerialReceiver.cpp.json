@@ -1,0 +1,57 @@
+{
+    "classes": [
+        {
+            "className": "SerialReceiver",
+            "lineNumber": 6,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "currentValue",
+                    "notify": "currentValueChanged",
+                    "read": "currentValue",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setCurrentValue"
+                }
+            ],
+            "qualifiedClassName": "SerialReceiver",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "currentValueChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "name": "setCurrentValue",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "SerialReceiver.h",
+    "outputRevision": 68
+}

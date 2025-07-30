@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/gauge">/home/eman/gauge/build/Desktop_Qt_6_8_3-Debug/gauge</file>
+
+  </qresource>
+</RCC>

@@ -1,0 +1,5 @@
+module gauge
+typeinfo appgauge.qmltypes
+prefer :/qt/qml/gauge/
+Main 1.0 Main.qml
+

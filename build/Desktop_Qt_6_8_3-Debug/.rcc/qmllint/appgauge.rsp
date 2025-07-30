@@ -1,0 +1,10 @@
+--bare
+-I
+/home/eman/gauge/build/Desktop_Qt_6_8_3-Debug
+-I
+/home/eman/Qt/6.8.3/gcc_64/qml
+--resource
+/home/eman/gauge/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/qmake_gauge.qrc
+--resource
+/home/eman/gauge/build/Desktop_Qt_6_8_3-Debug/.qt/rcc/appgauge_raw_qml_0.qrc
+/home/eman/gauge/Main.qml

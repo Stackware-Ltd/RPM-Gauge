@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/gauge/">
+    <file alias="Main.qml">/home/eman/gauge/Main.qml</file>
+  </qresource>
+</RCC>
+

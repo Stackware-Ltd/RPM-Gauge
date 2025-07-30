@@ -10,15 +10,15 @@ class SerialHandler : public QObject {
 public:
     explicit SerialHandler(QObject *parent = nullptr) {
 
-        serialRecv.setPortName("/dev/ttyUSB0");
-        serialRecv.setBaudRate(QSerialPort::Baud9600);
-        serialRecv.setBaudRate(QSerialPort::Baud9600);
-        serialRecv.setDataBits(QSerialPort::Data8);
-        serialRecv.setParity(QSerialPort::NoParity);
-        serialRecv.setStopBits(QSerialPort::OneStop);
-        serialRecv.setFlowControl(QSerialPort::NoFlowControl);
+        // serialRecv.setPortName("/dev/ttyUSB1");
+        // serialRecv.setBaudRate(QSerialPort::Baud9600);
+        // serialRecv.setBaudRate(QSerialPort::Baud9600);
+        // serialRecv.setDataBits(QSerialPort::Data8);
+        // serialRecv.setParity(QSerialPort::NoParity);
+        // serialRecv.setStopBits(QSerialPort::OneStop);
+        // serialRecv.setFlowControl(QSerialPort::NoFlowControl);
 
-        serialSend.setPortName("/dev/ttyUSB1");
+        serialSend.setPortName("/dev/ttyUSB0");
         serialSend.setBaudRate(QSerialPort::Baud9600);
         serialSend.setDataBits(QSerialPort::Data8);
         serialSend.setParity(QSerialPort::NoParity);
@@ -31,28 +31,28 @@ public:
             qDebug() << "Failed to open send port.";
         }
 
-        if (serialRecv.open(QIODevice::ReadOnly)) {
-            qDebug() << "Serial port opened.";
+        // if (serialRecv.open(QIODevice::ReadOnly)) {
+        //     qDebug() << "Serial port opened.";
 
-            connect(&serialRecv, &QSerialPort::readyRead, this, [this]() {
-                qDebug() << "Recevied Something!";
-                QByteArray data = serialRecv.readAll();
+        //     connect(&serialRecv, &QSerialPort::readyRead, this, [this]() {
+        //         qDebug() << "Recevied Something!";
+        //         QByteArray data = serialRecv.readAll();
 
-                for (char byte : data) {
-                    if (byte == '\n') {
-                        QString line = QString::fromUtf8(partialLine).trimmed();
-                        if (!line.isEmpty()) {
-                            qDebug() << "ESP32 says:" << line;
-                        }
-                        partialLine.clear();
-                    } else {
-                        partialLine.append(byte);
-                    }
-                }
-            });
-        } else {
-            qDebug() << "Failed to open serial port.";
-        }
+        //         for (char byte : data) {
+        //             if (byte == '\n') {
+        //                 QString line = QString::fromUtf8(partialLine).trimmed();
+        //                 if (!line.isEmpty()) {
+        //                     qDebug() << "ESP32 says:" << line;
+        //                 }
+        //                 partialLine.clear();
+        //             } else {
+        //                 partialLine.append(byte);
+        //             }
+        //         }
+        //     });
+        // } else {
+        //     qDebug() << "Failed to open serial port.";
+        // }
     }
 
     Q_INVOKABLE void sendData(const QString &data) {
@@ -64,7 +64,7 @@ public:
 
 private:
     QSerialPort serialSend;
-    QSerialPort serialRecv;
+    // QSerialPort serialRecv;
     QByteArray partialLine;
 };
 

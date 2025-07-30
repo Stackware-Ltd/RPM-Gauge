@@ -78,3 +78,85 @@ Click "Save" to close this menu.
 - If you enabled SSH, you can connect via:
   ```bash
   ssh pi@rpi-gauge.local
+  ```
+
+
+---
+
+# Post-Boot Qt6 Libraries Installation Guide
+
+This guide covers the installation of necessary Qt6 libraries and development tools on your Raspberry Pi after the initial OS setup and first boot. These libraries are essential to build and run the Qt-based RPM gauge application.
+
+---
+
+## Prerequisites
+
+- Raspberry Pi is powered on and connected to the internet.
+- You have terminal access to the Raspberry Pi (via SSH or directly).
+- The Raspberry Pi OS is updated (recommended but not mandatory).
+
+---
+
+## Step 1: Update System Packages
+
+Before installing new packages, ensure your system packages are up to date. Run the following commands in the terminal:
+
+```bash
+sudo apt update
+sudo apt upgrade -y
+```
+
+---
+
+## Step 2: Install Qt6 Core and Development Tools
+
+Install the essential Qt6 base development libraries and tools:
+
+```bash
+sudo apt install qt6-base-dev qt6-base-dev-tools qt6-qmake cmake -y
+```
+
+---
+
+## Step 3: Install QtQuick/QML Controls
+
+QtQuick and QML modules provide the UI framework required for the RPM gauge interface:
+
+```bash
+sudo apt install qt6-declarative-dev qt6-declarative-dev-tools -y
+sudo apt install qml6-module-qtquick-controls qml6-module-qtquick-controls2 -y
+```
+
+---
+
+## Step 4: Install Multimedia Support (Optional but Recommended)
+
+For audio/video handling support (if future features require it):
+
+```bash
+sudo apt install qml6-module-qtmultimedia libqt6multimedia6-dev -y
+```
+
+---
+
+## Step 5: (Optional) Install GUI Designer Tools
+
+If you want to visually design UI components (recommended if editing or expanding the UI):
+
+```bash
+sudo apt install qt6-tools-dev qt6-tools-dev-tools -y
+```
+
+---
+
+## Step 6: Verify Installation
+
+Check if Qt6 and tools installed correctly:
+
+```bash
+qmake --version
+cmake --version
+```
+
+
+

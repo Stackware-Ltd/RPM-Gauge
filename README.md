@@ -40,7 +40,7 @@ Before setting up, make sure you have the following hardware and tools:
 1. Insert your **microSD card** into your computer.  
    - If your laptop doesn’t have a microSD slot, use a USB card reader.
 2. In **Raspberry Pi Imager**, click:
-   - **"Choose OS"** → Select **“Raspberry Pi OS (32-bit)”** under the "Raspberry Pi OS (Recommended)" section.
+   - **"Choose OS"** → Select **“Raspberry Pi OS (64-bit)”** under the "Raspberry Pi OS (Recommended)" section.
 3. Click **"Choose Storage"** and select the correct SD card from the list.
 4. Before clicking "Write", configure the settings.
 

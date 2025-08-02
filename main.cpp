@@ -28,7 +28,7 @@ int main(int argc, char *argv[])
     engine.rootContext()->setContextProperty("resp", m_resp);
 
     SerialComm *m_serialComm = new SerialComm(portName);
-    engine.rootContext()->setContextProperty("resp", m_resp);
+    engine.rootContext()->setContextProperty("serial", m_serialComm);
 
     engine.addImportPath("qrc:/assets");
 

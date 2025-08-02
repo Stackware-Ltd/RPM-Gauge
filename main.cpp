@@ -31,8 +31,7 @@ int main(int argc, char *argv[])
     SerialComm *m_serialComm = new SerialComm(portName);
     engine.rootContext()->setContextProperty("serial", m_serialComm);
 
-    engine.addImportPath("qrc:/assets");
-    engine.addImportPath("qrc:/RPMGauge/assets");
+    engine.addImportPath("qrc:/");
 
     const QUrl url(QStringLiteral("qrc:/RPMGauge/assets/main.qml"));
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,

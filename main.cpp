@@ -1,10 +1,15 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
+#include <QQmlContext>
+#include <responsive.h>
 
 int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);
     QQmlApplicationEngine engine;
+
+    Responsive *m_resp = new Responsive(720, 720, 720, 720, &app);
+    engine.rootContext()->setContextProperty("resp", m_resp);
 
     engine.addImportPath("qrc:/assets");
 

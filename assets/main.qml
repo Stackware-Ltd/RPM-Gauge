@@ -2,27 +2,29 @@ import QtQuick
 import components 1.0
 
 Window {
-    width: 720
-    height: 720
+    id: rootWindow
+    width: resp.getScreenWidth()
+    height: resp.getScreenHeight()
     visible: true
+    visibility: Window.Maximized
     title: qsTr("RPM Gauge")
+    color: "#000000"
 
-    property int baseAssetWidth: 720
-    property int baseAssetHeight: 720
-    property real respWidthFactor: width / baseAssetWidth
-    property real respHeightFactor: height / baseAssetHeight
-    property real respAvgFactor: Math.sqrt(Math.pow(respWidthFactor, 2) + Math.pow(respHeightFactor, 2))
+    FontLoader { id: din_condensed_bold; source: "qrc:/assets/fonts/din-condensed-bold.ttf" }
+    FontLoader { id: din_next_lt_arabic_bold; source: "qrc:/assets/fonts/din-next-lt-alabic-bold.ttf" }
+    FontLoader { id: din_next_lt_arabic_regular; source: "qrc:/assets/fonts/din-next-lt-alabic-regular.ttf" }
+    FontLoader { id: din_next_lt_pro_bold; source: "qrc:/assets/fonts/din-next-lt-pro-bold.otf" }
+    FontLoader { id: din_next_lt_pro_medium; source: "qrc:/assets/fonts/din-next-lt-pro-medium.otf" }
+    FontLoader { id: din_next_lt_pro_regular; source: "qrc:/assets/fonts/din-next-lt-pro-regular.otf" }
 
     RPMGauge {
         id: rpmGauge
-        width: 751 * respWidthFactor * 0.4
-        height: 751 * respHeightFactor * 0.4
-        value: outputcontroller.rpm2
-        anchors {
-            top: parent.top
-            left: parent.left
-            topMargin: 212 * respHeightFactor * 0.30
-            leftMargin: 1018 * respWidthFactor * 0.535
-        }
+        size: resp.average(rootWindow.height)
+        enableAnimation: false
+        units: "RPM"
+        minRPM: 0
+        maxRPM: 11000
+
+        anchors.centerIn: parent
     }
 }

@@ -11,6 +11,8 @@ set(CMAKE_AUTOUIC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Quick)
 
+add_subdirectory(modules/responsive)
+
 qt_add_executable(RPM-Gauge
     main.cpp
 )
@@ -37,6 +39,7 @@ set_target_properties(RPM-Gauge PROPERTIES
 
 target_link_libraries(RPM-Gauge
     PRIVATE Qt6::Quick
+    responsive
 )
 
 include(GNUInstallDirs)

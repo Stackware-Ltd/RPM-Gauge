@@ -1,4 +1,3 @@
 module components
 
-RPMGauge	1.0 RPMGauge.qml
-CircularBar		1.0 CircularBar.qml
+RPMGauge	1.0 RPMGauge/RPMGauge.qml

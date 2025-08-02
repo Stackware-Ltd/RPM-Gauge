@@ -108,48 +108,19 @@ sudo apt upgrade -y
 
 ---
 
-## Step 2: Install Qt6 Core and Development Tools
+## Step 2: Install Qt6 Core QML Modules
 
 Install the essential Qt6 base development libraries and tools:
 
 ```bash
-sudo apt install qt6-base-dev qt6-base-dev-tools qt6-qmake cmake -y
+sudo apt install git cmake wget build-essential
+sudo apt install qt6-* -y
+sudo apt install qml6-module-* -y
 ```
 
 ---
 
-## Step 3: Install QtQuick/QML Controls
-
-QtQuick and QML modules provide the UI framework required for the RPM gauge interface:
-
-```bash
-sudo apt install qt6-declarative-dev qt6-declarative-dev-tools -y
-sudo apt install qml6-module-qtquick-controls qml6-module-qtquick-controls2 -y
-```
-
----
-
-## Step 4: Install Multimedia Support (Optional but Recommended)
-
-For audio/video handling support (if future features require it):
-
-```bash
-sudo apt install qml6-module-qtmultimedia libqt6multimedia6-dev -y
-```
-
----
-
-## Step 5: (Optional) Install GUI Designer Tools
-
-If you want to visually design UI components (recommended if editing or expanding the UI):
-
-```bash
-sudo apt install qt6-tools-dev qt6-tools-dev-tools -y
-```
-
----
-
-## Step 6: Verify Installation
+## Step 3: Verify Installation
 
 Check if Qt6 and tools installed correctly:
 
@@ -158,5 +129,40 @@ qmake --version
 cmake --version
 ```
 
+---
 
+## Step 4: Download or Clone code from this repository
 
+```bash
+cd ~
+git clone https://github.com/Stackware-Ltd/RPM-Gauge.git
+```
+
+---
+
+## Step 5: Build project
+
+```bash
+cd ./RPM-Gauge
+mkdir build && cd build
+cmake ..
+make
+```
+
+## Step 7: Setup Auto start using Cron
+
+```bash
+crontab -e
+```
+Specifically, add the following command to crontab so that the application runs each time the RPi is booted up.
+
+```bash
+@reboot cd ~/RPM-Gauge/build && ./RPM-Gauge --port ttyAMA0
+```
+
+## Step 7: Run Project Manually (Optional)
+
+```bash
+cd RPM-Gauge/build
+./RPM-Gauge --port ttyAMA0
+```

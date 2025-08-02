@@ -6,7 +6,7 @@ Window {
     width: resp.getScreenWidth()
     height: resp.getScreenHeight()
     visible: true
-    visibility: Window.Maximized
+    visibility: Window.FullScreen
     title: qsTr("RPM Gauge")
     color: "#000000"
 

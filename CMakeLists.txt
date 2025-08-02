@@ -30,6 +30,7 @@ qt_add_qml_module(RPM-Gauge
     RESOURCES
         assets/fonts/din-condensed-bold.ttf assets/fonts/din-next-lt-alabic-bold.ttf assets/fonts/din-next-lt-alabic-regular.ttf assets/fonts/din-next-lt-pro-bold.otf assets/fonts/din-next-lt-pro-medium.otf assets/fonts/din-next-lt-pro-regular.otf
         assets/images/gauge_background.svg assets/images/gauge_inner_ring.svg assets/images/gauge_needle.svg assets/images/gauge_needle_glow_blue.svg assets/images/gauge_needle_glow_purple.svg assets/images/gauge_needle_glow_red.svg assets/images/gauge_needle_glow_white.svg
+    OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/qmltypes
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

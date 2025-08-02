@@ -1,5 +1,6 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
+import RPMGauge 1.0
 
 Item {
     id: root
@@ -28,7 +29,7 @@ Item {
     Image {
         id: gaugeBackground
         anchors.fill: parent
-        source: "qrc:/assets/images/gauge_background.svg"
+        source: "qrc:/RPMGauge/assets/images/gauge_background.svg"
         fillMode: Image.PreserveAspectFit
         sourceSize: Qt.size(gaugeBackground.width, gaugeBackground.height)
 
@@ -38,7 +39,7 @@ Item {
             id: gaugeInnerRing
             height: root.size * 0.09
             width: root.size * 0.09
-            source: "qrc:/assets/images/gauge_inner_ring.svg"
+            source: "qrc:/RPMGauge/assets/images/gauge_inner_ring.svg"
             fillMode: Image.PreserveAspectFit
             sourceSize: Qt.size(bottomGlow.width, bottomGlow.height)
 
@@ -63,7 +64,7 @@ Item {
                 id: bottomGlow
                 height: root.size * 0.543
                 width: root.size * 0.006
-                source: "qrc:/assets/images/gauge_needle_glow_red.svg"
+                source: "qrc:/RPMGauge/assets/images/gauge_needle_glow_red.svg"
                 fillMode: Image.PreserveAspectFit
                 sourceSize: Qt.size(bottomGlow.width, bottomGlow.height)
 
@@ -136,7 +137,7 @@ Item {
                     id: gaugeFlareBlue
                     height: root.size * 0.35
                     width: root.size * 0.135
-                    source: "qrc:/assets/images/gauge_needle_glow_blue.svg"
+                    source: "qrc:/RPMGauge/assets/images/gauge_needle_glow_blue.svg"
                     fillMode: Image.PreserveAspectFit
                     sourceSize: Qt.size(gaugeFlareBlue.width, gaugeFlareBlue.height)
 
@@ -196,7 +197,7 @@ Item {
                     id: gaugeFlarePurple
                     height: root.size * 0.468
                     width: root.size * 0.117
-                    source: "qrc:/assets/images/gauge_needle_glow_purple.svg"
+                    source: "qrc:/RPMGauge/assets/images/gauge_needle_glow_purple.svg"
                     fillMode: Image.PreserveAspectFit
                     sourceSize: Qt.size(gaugeFlarePurple.width, gaugeFlarePurple.height)
 

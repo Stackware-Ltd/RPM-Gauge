@@ -151,15 +151,21 @@ cmake ..
 make
 ```
 
-## Step 7: Setup Auto start using Cron
+## Step 7: Setup Auto start
 
 ```bash
-crontab -e
+mkdir -p ~/.config/autostart
+nano ~/.config/autostart/rpm-gauge.desktop
 ```
-Specifically, add the following command to crontab so that the application runs each time the RPi is booted up.
+Specifically, add the following so that the application runs each time the RPi is booted up. Make sure Exec path is correct as per your directory
 
 ```bash
-@reboot cd ~/RPM-Gauge/build && ./RPM-Gauge --port ttyAMA0
+[Desktop Entry]
+Type=Application
+Name=RPM Gauge
+Comment=Launches the RPM Gauge Qt GUI
+Exec=/home/pi/RPM-Gauge/build/RPM-Gauge --port ttyS0
+Terminal=false
 ```
 
 ## Step 7: Run Project Manually (Optional)

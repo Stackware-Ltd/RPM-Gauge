@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/components/CircularBar.qml</file>
+        <file>assets/components/RPMGauge.qml</file>
+        <file>assets/main.qml</file>
+        <file>assets/components/qmldir</file>
+    </qresource>
+</RCC>

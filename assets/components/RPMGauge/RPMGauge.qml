@@ -7,7 +7,7 @@ Item {
     implicitHeight: root.size
 
     property real size: 331
-    property real rpm: 0
+    property real rpm: serial.rpm
     property int minRPM: 0
     property int maxRPM: 50
     property string units: "RPM"

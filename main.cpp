@@ -2,13 +2,32 @@
 #include <QQmlApplicationEngine>
 #include <QQmlContext>
 #include <responsive.h>
+#include <serialcomm.h>
 
 int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);
     QQmlApplicationEngine engine;
 
+    // Parse command line
+    QCommandLineParser parser;
+    parser.setApplicationDescription("RPM Monitor");
+    parser.addHelpOption();
+
+    QCommandLineOption portOption(QStringList() << "p" << "port",
+                                  "Serial port device (e.g., ttyUSB0, ttyAMA0). Default is ttyAMA0.",
+                                  "port", "ttyAMA0");
+    parser.addOption(portOption);
+    parser.process(app);
+
+    QString portName = parser.value(portOption);
+    qDebug() << "Using serial port ==>" << portName;
+
+    // Initialize backend modules
     Responsive *m_resp = new Responsive(720, 720, 720, 720, &app);
+    engine.rootContext()->setContextProperty("resp", m_resp);
+
+    SerialComm *m_serialComm = new SerialComm(portName);
     engine.rootContext()->setContextProperty("resp", m_resp);
 
     engine.addImportPath("qrc:/assets");

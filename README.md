@@ -94,6 +94,8 @@ This guide covers the installation of necessary Qt6 libraries and development to
 - Raspberry Pi is powered on and connected to the internet.
 - You have terminal access to the Raspberry Pi (via SSH or directly).
 - The Raspberry Pi OS is updated (recommended but not mandatory).
+- Serial Port is enabled from configuration menu
+- Serial Console is disabled from configuration menu
 
 ---
 

@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stackware-Ltd/.github/dev/assets/Banner%20Design.png" alt="Stackware Ltd" width="1200">
+</p>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Stackware-Ltd/.github/dev/assets/Stackware%20Logo%20Transparent.png" alt="Stackware Ltd" width="400">
+</p>
+
+**Custom software development company specialising in HMI modernisation, embedded interfaces, and connected products.**
+
+We transform outdated HMIs into modern, premium interfaces, and build custom desktop, mobile, embedded, web and cloud applications. We work across manufacturing, medical, automotive, retail and enterprise, taking products from concept to production with one integrated team accountable throughout.
 # Raspberry Pi Environment Setup Guide  
 *For Qt-based RPM Gauge Project*
 

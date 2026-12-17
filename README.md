@@ -186,4 +186,18 @@ The project code is available under the [MIT License](LICENSE). Bundled fonts us
 
 ## About Stackware
 
-[Stackware](https://stackware.co.uk) builds Qt applications, embedded interfaces and connected products. [Need a custom instrument cluster or HMI? Talk to us](https://stackware.co.uk/services/qt-application-development/).
+<p align="center">
+  <a href="https://stackware.co.uk/services/hmi-modernisation/">
+    <img src="https://raw.githubusercontent.com/Stackware-Ltd/.github/dev/assets/Banner%20Design.png" alt="Stackware: Qt and HMI development" width="1200">
+  </a>
+</p>
+
+<p>
+  <a href="https://stackware.co.uk">
+    <img src="https://raw.githubusercontent.com/Stackware-Ltd/.github/dev/assets/Stackware%20Logo%20Transparent.png" alt="Stackware Ltd" width="240">
+  </a>
+</p>
+
+[Stackware](https://stackware.co.uk) builds Qt applications, embedded interfaces and connected products. We help teams modernise existing HMIs and bring custom interfaces from concept to production.
+
+**[Need a custom instrument cluster or HMI? Talk to us](https://stackware.co.uk/services/qt-application-development/).** Explore our [HMI modernisation services](https://stackware.co.uk/services/hmi-modernisation/).

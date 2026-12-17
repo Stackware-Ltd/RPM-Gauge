@@ -211,7 +211,7 @@ Item {
             id: rpmLabel
             text: Math.floor(root.rpm)
             color: "#FFFFFF"
-            font.family: din_condensed_bold.font.family
+            font.family: barlow_condensed_bold.name
             font.pixelSize: root.size * 0.08
             font.weight: Font.Bold
             font.italic: true
@@ -225,7 +225,7 @@ Item {
                 id: units
                 text: root.units
                 color: "#FFFFFF"
-                font.family: din_condensed_bold.font.family
+                font.family: barlow_condensed_bold.name
                 font.pixelSize: root.size * 0.040
                 font.weight: Font.Normal
                 font.italic: true
@@ -265,7 +265,7 @@ Item {
             delegate: Label {
                 text: model.value
                 color: "#FFFFFF"
-                font.family: din_condensed_bold.font.family
+                font.family: barlow_condensed_bold.name
                 font.pixelSize: root.size * 0.05
                 font.weight: Font.Normal
                 horizontalAlignment: Text.AlignHCenter

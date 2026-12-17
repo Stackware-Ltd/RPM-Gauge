@@ -82,3 +82,8 @@ build
 .rcc/
 .uic/
 /build*/
+
+# Local maintenance tools and preview intermediates
+.work-tools/
+.work-preview/
+firmware/.pio/

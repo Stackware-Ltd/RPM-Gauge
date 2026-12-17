@@ -10,12 +10,9 @@ Window {
     title: qsTr("RPM Gauge")
     color: "#000000"
 
-    FontLoader { id: din_condensed_bold; source: "qrc:/RPMGauge/assets/fonts/din-condensed-bold.ttf" }
-    FontLoader { id: din_next_lt_arabic_bold; source: "qrc:/RPMGauge/assets/fonts/din-next-lt-alabic-bold.ttf" }
-    FontLoader { id: din_next_lt_arabic_regular; source: "qrc:/RPMGauge/assets/fonts/din-next-lt-alabic-regular.ttf" }
-    FontLoader { id: din_next_lt_pro_bold; source: "qrc:/RPMGauge/assets/fonts/din-next-lt-pro-bold.otf" }
-    FontLoader { id: din_next_lt_pro_medium; source: "qrc:/RPMGauge/assets/fonts/din-next-lt-pro-medium.otf" }
-    FontLoader { id: din_next_lt_pro_regular; source: "qrc:/RPMGauge/assets/fonts/din-next-lt-pro-regular.otf" }
+    FontLoader { id: barlow_regular; source: "qrc:/RPMGauge/assets/fonts/barlow/Barlow-Regular.ttf" }
+    FontLoader { id: barlow_bold; source: "qrc:/RPMGauge/assets/fonts/barlow/Barlow-Bold.ttf" }
+    FontLoader { id: barlow_condensed_bold; source: "qrc:/RPMGauge/assets/fonts/barlow-condensed/BarlowCondensed-Bold.ttf" }
 
     RPMGauge {
         id: rpmGauge
